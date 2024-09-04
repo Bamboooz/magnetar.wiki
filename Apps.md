@@ -1,1 +1,5 @@
-add later
+## Adding apps
+
+## Launching apps
+
+## Removing apps
