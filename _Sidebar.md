@@ -2,7 +2,7 @@
 
 - [Roadmap](https://github.com/Bamboooz/magnetar/wiki/Roadmap)
 - [Basics]()
-    - [Running magnetar]()
+    - [Opening magnetar]()
     - [Adding magnetar to autostart]()
 - [Modules]()
     - [Apps]()
