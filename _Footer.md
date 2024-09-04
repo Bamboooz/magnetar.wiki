@@ -1,0 +1,1 @@
+If you like magnetar, you can support the creator on [Ko-fi](https://ko-fi.com/bamboooz)
