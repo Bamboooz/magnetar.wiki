@@ -1,5 +1,3 @@
-# magnetar roadmap
-
 ## Things planned for version 0.0.7
 
 - [ ] Working settings with theme, language, keybind etc.
