@@ -11,4 +11,5 @@
 - [ ] Rework the commands system to have a "should display window" variable, required to support sudo commands for linux
 - [ ] magnetar website
 - [ ] bump to tauri 2.0 as soon as it becomes stable providing faster IPC communication
+- [ ] make magnetar's window move with the size of the task bar, currently only works with default task bar size
 
