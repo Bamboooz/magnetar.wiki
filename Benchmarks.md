@@ -6,7 +6,7 @@
 
 *RAM*: *16GB 3200MHz*
 
-## Benchmark
+## Resource usage benchmark
 
 | State      | CPU (%) | RAM (Mb) |
 |------------|---------|----------|
