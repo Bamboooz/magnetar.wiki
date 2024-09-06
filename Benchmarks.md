@@ -6,8 +6,9 @@
 
 *RAM*: *16GB 3200MHz*
 
-## magnetar running in the background
+## Benchmark
 
-
-
-## magnetar opened
+| State      | CPU (%) | RAM (Mb) |
+|------------|---------|----------|
+| opened     | 0.1-0.3 | 80-120   |
+| background | 0       | ~5       |
