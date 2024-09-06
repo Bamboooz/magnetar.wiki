@@ -4,7 +4,7 @@ magnetar's apps module allows you to save `exe` or `lnk` (app shortcut) files to
 
 ## Adding apps
 
-To add a new app, you need to press the `New app` button, which will open an explorer window where you can select your apps to add.
+To add a new app, you need to press the `Add a new app` button, which will open an explorer window where you can select your apps to add.
 
 ## Launching apps
 
