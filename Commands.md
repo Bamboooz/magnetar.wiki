@@ -24,7 +24,7 @@ As you can see, it consists of the category segments, which have the commands in
 
 The command itself consists of a label, the command itself and whether magnetar should trigger an UAC prompt (admin permission request) on command execution.
 
-After editing your commands.json file, you simply need to save it, and relaunch magnetar and if you had done everything corectly, you should be able to see your commands there.
+After editing your commands.json file, you simply need to save it, and relaunch magnetar and if you had done everything correctly, you should be able to see your commands there.
 
 If the json has a wrong format, then no commands will be visible, and if a certain command will have a wrong format, it will also be invisible.
 
