@@ -3,6 +3,7 @@
 - [ ] Working settings with theme, language, keybind etc.
 - [ ] A magnetar documentation made with GitHub wiki
 - [ ] magnetar's memory/cpu benchmark in the wiki
+- [ ] Contributing policy and guideline
 
 ## Future plans
 
