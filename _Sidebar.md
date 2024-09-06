@@ -1,6 +1,7 @@
 # Table of Contents
 
 - [Roadmap](https://github.com/Bamboooz/magnetar/wiki/Roadmap)
+- [Benchmarks](https://github.com/Bamboooz/magnetar/wiki/Benchmarks)
 - [Basics](https://github.com/Bamboooz/magnetar/wiki/Basics)
     - [Opening magnetar](https://github.com/Bamboooz/magnetar/wiki/Basics#opening-magnetar)
     - [Adding magnetar to autostart](https://github.com/Bamboooz/magnetar/wiki/Basics#adding-magnetar-to-autostart)
