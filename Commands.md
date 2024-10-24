@@ -8,7 +8,36 @@ To modify existing/add new commands you have to find the `commands.json` file lo
 
 To add a new command, you need to understand the structure of the file.
 
-You can find an example `commands.json` file [here]().
+This is an example `commands.json` file:
+
+```json
+{
+  "Scans": [
+    {
+      "label": "Perform a system integrity scan",
+      "command": "start cmd /k sfc /scannow",
+      "admin": true
+    },
+    {
+      "label": "Scan your drive in search of bad sectors",
+      "command": "start cmd /k CHKDSK /F /R /X",
+      "admin": true
+    }
+  ],
+  "Cleanup": [
+    {
+      "label": "Delete application temp files",
+      "command": "start cmd /k del /q /f /s %TEMP%\\",
+      "admin": false
+    },
+    {
+      "label": "Delete windows temp files",
+      "command": "start cmd /k del /q /s /q C:\\Windows\\Temp\\",
+      "admin": false
+    }
+  ]
+}
+```
 
 As you can see, it consists of the category segments, which have the commands inside them:
 
