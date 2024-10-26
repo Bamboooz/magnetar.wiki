@@ -16,6 +16,3 @@
     - [Commands](https://github.com/Bamboooz/magnetar/wiki/Commands)
         - [Modifying commands](https://github.com/Bamboooz/magnetar/wiki/Commands#modifying-commands)
         - [Launching commands](https://github.com/Bamboooz/magnetar/wiki/Commands#launching-commands)
-- [Customization](https://github.com/Bamboooz/magnetar/wiki/Customisation)
-    - [Settings](https://github.com/Bamboooz/magnetar/wiki/Customisation#settings)
-    - [Custom themes](https://github.com/Bamboooz/magnetar/wiki/Customisation#custom-themes)
